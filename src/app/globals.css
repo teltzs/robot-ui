@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --background: #1f2527;
+  --foreground: #fdfdfd;
+}
+
+html, body {
+  background: #1f2527 !important;
+  color: #fdfdfd !important;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+.robot-ui-dark {
+  --page-bg: #1f2527;
+  --grid-bg: #2b3538;
+  --border-color: #6d6d6d;
+  --gradient-start: #4fadcd;
+  --gradient-end: #5fb9b4;
+  --card-text: #fdfdfd;
+}
+
+.robot-ui-dark .grid-container {
+  background: var(--grid-bg);
+  border: 1px solid var(--border-color);
+}
+
+.robot-ui-dark .grid-cell {
+  border: 1px solid var(--border-color);
+}
+
+.robot-ui-dark .primary-button {
+  background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+  color: #1f2527 !important;
+  border: none;
+}
+
+.robot-ui-dark [data-variant="outline"] {
+  color: var(--gradient-start) !important;
+  border: 2px solid transparent !important;
+  background: linear-gradient(var(--page-bg), var(--page-bg)) padding-box,
+              linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%) border-box !important;
+}
+
+.robot-ui-dark [data-callout],
+.robot-ui-dark [data-callout-root],
+.robot-ui-dark .rt-CalloutRoot {
+  background: var(--grid-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--card-text) !important;
+}
+
+.robot-ui-dark [data-callout] *,
+.robot-ui-dark [data-callout-root] *,
+.robot-ui-dark .rt-CalloutRoot * {
+  color: var(--card-text) !important;
+}
